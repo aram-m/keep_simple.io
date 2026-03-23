@@ -1,0 +1,150 @@
+@use '../../styles/tokens' as *;
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: $overlay-bg;
+  padding: $space-xl;
+}
+
+.modal {
+  background: $bg-card;
+  border-radius: $border-radius;
+  box-shadow: $shadow-card;
+  max-width: 900px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+
+  @media (max-width: 640px) {
+    max-width: 100%;
+    max-height: 100vh;
+    border-radius: 0;
+    height: 100%;
+  }
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: $space-xl $space-2xl;
+  border-bottom: 1px solid $border-color;
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: $space-sm;
+}
+
+.title {
+  font-size: $font-size-lg;
+  font-weight: 600;
+}
+
+.close {
+  color: $text-secondary;
+  padding: $space-xs;
+  border-radius: $border-radius;
+  &:hover { color: $text-primary; background: $bg-hover; }
+}
+
+.body {
+  padding: $space-2xl;
+  flex: 1;
+}
+
+.scenario {
+  font-size: $font-size-base;
+  color: $text-primary;
+  margin-bottom: $space-xl;
+  line-height: 1.5;
+}
+
+.demos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $space-xl;
+  margin-bottom: $space-xl;
+
+  @media (max-width: 640px) { grid-template-columns: 1fr; }
+}
+
+.demoPanel {
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  overflow: hidden;
+}
+
+.panelLabel {
+  font-size: $font-size-sm;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: $space-sm $space-md;
+  background: $bg-alt;
+  border-bottom: 1px solid $border-color;
+  color: $text-secondary;
+}
+
+.panelContent {
+  padding: $space-lg;
+  min-height: 150px;
+}
+
+.panelDescription {
+  padding: $space-sm $space-md;
+  font-size: $font-size-sm;
+  color: $text-secondary;
+  border-top: 1px solid $border-color;
+  line-height: 1.5;
+}
+
+.explanation {
+  background: $bg-alt;
+  border-radius: $border-radius;
+  padding: $space-lg;
+}
+
+.explanationLabel {
+  font-size: $font-size-sm;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: $text-secondary;
+  margin-bottom: $space-sm;
+}
+
+.explanation p {
+  font-size: $font-size-base;
+  line-height: 1.6;
+  color: $text-primary;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: $space-lg;
+  padding: $space-lg $space-2xl;
+  border-top: 1px solid $border-color;
+}
+
+.navButton {
+  color: $text-secondary;
+  padding: $space-sm;
+  border-radius: $border-radius;
+  &:hover { color: $text-primary; background: $bg-hover; }
+}
+
+.navCount {
+  font-size: $font-size-sm;
+  color: $text-secondary;
+}
