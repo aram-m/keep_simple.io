@@ -1,0 +1,16 @@
+@use '../../../styles/tokens' as *;
+
+.tag {
+  display: inline-block;
+  padding: 2px $space-sm;
+  border-radius: $border-radius;
+  font-size: $font-size-sm;
+  font-weight: 500;
+  color: $color-white;
+  line-height: 1.4;
+
+  &[data-category='decision'] { background-color: $tag-orange; }
+  &[data-category='perception'] { background-color: $tag-purple; }
+  &[data-category='memory'] { background-color: $tag-olive; }
+  &[data-category='social'] { background-color: $tag-green; }
+}

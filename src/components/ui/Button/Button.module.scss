@@ -1,0 +1,24 @@
+@use '../../../styles/tokens' as *;
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: $space-sm $space-lg;
+  border-radius: $border-radius;
+  font-size: $font-size-base;
+  font-weight: 500;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.primary {
+  background-color: $color-primary;
+  color: $color-white;
+  &:hover { background-color: $color-primary-hover; }
+}
+
+.ghost {
+  background-color: transparent;
+  color: $text-primary;
+  &:hover { background-color: $bg-hover; }
+}

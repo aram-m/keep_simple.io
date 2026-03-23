@@ -1,0 +1,9 @@
+@use '../../../styles/tokens' as *;
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: $font-size-sm;
+  font-weight: 600;
+  color: $text-secondary;
+}
